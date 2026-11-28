@@ -1,6 +1,6 @@
 # LINE PILOT / MANATY LAB ML-10
 
-中学2年・一次関数の基礎先行版 v0.6。傾き・切片、グラフと式、LINE SHOT、TIME ATTACK、FREE FLIGHT、LINE LOCK（2点に直線を重ねるゲーム）。
+中学2年・1次関数の基礎先行版 v0.6。傾き・切片、グラフと式、LINE SHOT、TIME ATTACK、FREE FLIGHT、LINE LOCK（2点に直線を重ねるゲーム）。
 
 - Play: https://manaty-bit.github.io/line-pilot/
 - 対応言語: 日本語・英語 (Chinese not yet supported)
