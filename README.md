@@ -31,3 +31,6 @@ Except for third-party materials and similar content, copyright belongs to the r
 
 Without permission from the rights holder, redistribution of the source code or modified versions, sale of the resource itself, and redistribution as paid content are prohibited.
 
+
+## Third-party font
+Latin Modern Math (Computer Modern family), distributed under GUST Font License / LPPL 1.3c or later. See `fonts/GUST-FONT-LICENSE.txt`. Font is unmodified and served locally.
