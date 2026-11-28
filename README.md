@@ -1,6 +1,6 @@
 # LINE PILOT / MANATY LAB ML-10
 
-中学2年・一次関数の基礎先行版 v0.5。傾き・切片、グラフと式、LINE SHOT、TIME ATTACK、FREE FLIGHT、LINE LOCK（2点に直線を重ねるゲーム）。
+中学2年・一次関数の基礎先行版 v0.6。傾き・切片、グラフと式、LINE SHOT、TIME ATTACK、FREE FLIGHT、LINE LOCK（2点に直線を重ねるゲーム）。
 
 - Play: https://manaty-bit.github.io/line-pilot/
 - 対応言語: 日本語・英語 (Chinese not yet supported)
@@ -34,3 +34,6 @@ Without permission from the rights holder, redistribution of the source code or 
 
 ## Third-party font
 Latin Modern Math (Computer Modern family), distributed under GUST Font License / LPPL 1.3c or later. See `fonts/GUST-FONT-LICENSE.txt`. Font is unmodified and served locally.
+
+### v0.6
+ポータルと共通の配色、数式と分数の固定高さ、誤概念に基づく選択肢、2点からの傾き、任意の2点でグラフを描く問題を追加。既存の学習記録・LINE LOCKを維持。
