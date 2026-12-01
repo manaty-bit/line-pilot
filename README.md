@@ -1,10 +1,10 @@
 # LINE PILOT / MANATY LAB ML-10
 
-中学2年・1次関数の基礎先行版 v0.6。傾き・切片、グラフと式、LINE SHOT、TIME ATTACK、FREE FLIGHT、LINE LOCK（2点に直線を重ねるゲーム）。
+中学2年・1次関数 v0.7（LINE GATE 応用コース追加）。傾き・切片、グラフと式、LINE SHOT、TIME ATTACK、FREE FLIGHT、LINE LOCK（2点に直線を重ねるゲーム）。
 
 - Play: https://manaty-bit.github.io/line-pilot/
 - 対応言語: 日本語・英語 (Chinese not yet supported)
-- 学習記録は端末内保存。賞状画像・標準・図形融合コースは未実装。
+- 学習記録は端末内保存。賞状画像・その他の標準・図形融合コースは未実装。LINE GATEは日本語・英語・簡体字中国語に対応（既存基礎コースは日英）。
 - 共通利用条件: https://manaty-bit.github.io/math-app-portal/terms.html
 
 ## 利用条件（日本語）
@@ -37,3 +37,10 @@ Latin Modern Math (Computer Modern family), distributed under GUST Font License 
 
 ### v0.6
 ポータルと共通の配色、数式と分数の固定高さ、誤概念に基づく選択肢、2点からの傾き、任意の2点でグラフを描く問題を追加。既存の学習記録・LINE LOCKを維持。
+
+### v0.7 — LINE GATE
+
+- `line-gate.html`：27形式、実験・演習、BASIC / STANDARD / HIGH LEVEL、範囲の自力入力、初回正答率とコンボ。
+- 斜めの線分、三角形と凸多角形、切片の範囲、指定辺、複数線分、分離区間、定点、長方形の面積条件を収録。
+- 有理数で境界・端点・区間の正誤を判定。表示座標と判定を分離。
+- 学習データはブラウザ内に保存。旧コースの保存形式は変更しない。
