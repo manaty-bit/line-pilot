@@ -51,3 +51,9 @@ Latin Modern Math (Computer Modern family), distributed under GUST Font License 
 - Stepwise explanations, reveal ends scoring, language changes preserve the current question and input.
 - Existing course CSS: shorter formula boxes, sticky actions and safe panel scrolling.
 - Mathematical engine unchanged. JavaScript syntax and mocked DOM state transitions checked; real browser and physical device layout verification pending.
+
+## Phase 5-A-6 候補
+
+通常の採点付きミッションをPractice V1へ接続。点の配置、取消・座標選択のキャンセル、係数の調整は採点しない。点・直線・式の指定条件を既存の有理数モデルで「確認する」時に判定。1回目のヒントは方針、2回目は正しい傾き・切片や補助表示が含まれるため解答閲覧扱い。旧GOLD/SILVER、TIME ATTACK、自由探究・回避、既存の保存済み中断データの再開は従来のまま。Practice V1は新規通常演習の成績を保持する。
+
+公開 main の v0.8 に面積二等分と等積変形は確認できないため、本工程で追加しない。再開は `node tests/browser.mjs`。Chromiumの4画面、式と点の独立検算、途中操作・ヒント・再挑戦、言語・テーマ切替を確認。実機は未確認。
