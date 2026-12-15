@@ -19,6 +19,13 @@ try{
    return count;
   });
   assert.ok(n>200);
+  await p.evaluate(()=>{start(3);while(run.deck[run.i].kind!=='equation'&&run.i+1<run.deck.length)next()});
+  if(width<500){
+   assert.equal(await p.locator('.bottom').evaluate(e=>getComputedStyle(e).position),'static');
+   const keys=await p.locator('[data-choose]').evaluateAll(els=>els.map(e=>e.getAttribute('data-choose')));
+   assert.ok(keys.length>0);
+   for(const key of keys)await p.locator('[data-choose="'+key+'"]').tap();
+  }
   await p.evaluate(()=>{freeFlight();document.querySelector('#fas').dispatchEvent(new Event('input'));if(practice)throw Error('free exploration scored');start(1)});
   const statuses=await p.evaluate(()=>{
    const fill=q=>{
