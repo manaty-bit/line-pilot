@@ -3,8 +3,8 @@
 中学2年・1次関数 v0.8（COCKPIT UPDATE）。傾き・切片、グラフと式、LINE SHOT、TIME ATTACK、FREE FLIGHT、LINE LOCK（2点に直線を重ねるゲーム）。
 
 - Play: https://manaty-bit.github.io/line-pilot/
-- 対応言語: 日本語・英語 (Chinese not yet supported)
-- 学習記録は端末内保存。賞状画像・その他の標準・図形融合コースは未実装。LINE GATEは日本語・英語・簡体字中国語に対応（既存基礎コースは日英）。
+- 対応言語: 日本語・英語・簡体字中国語
+- 学習記録は端末内保存。基礎5ステージと LINE SHOT に共通認定証を追加。
 - 共通利用条件: https://manaty-bit.github.io/math-app-portal/terms.html
 
 ## 利用条件（日本語）
@@ -64,3 +64,12 @@ Latin Modern Math (Computer Modern family), distributed under GUST Font License 
 - FREE FLIGHT は現在の直線を破線に固定できる。実線との交点、平行移動量、重なりを既存の有理数モデルで判定する。
 - 基礎アプリの設定から明暗を選択。SIMPLE / FUN と独立。別ページの LINE GATE は今回は変更しない。
 - 既存検査のほか、Playwright 導入後にリポジトリ直下で `node tests/phase7.mjs` を実行。幅320・375・390・844・1366pxで操作、数式、状態維持を確認する。
+- 設定で日本語、英語、簡体字中国語を切り替え可能。
+
+### 共通認定証（LP-1）
+
+新規開始の Stage 0〜4 と LINE SHOT が対象。ヒントなしで全問初回正解なら金、その他の全問達成は銀。2段階目のヒントは解答閲覧として記録。中断からの再開、時間制、自由探究、2点から式へ、LINE LOCK、LINE GATE は対象外。
+
+結果画面で 2400×1600 PNG を保存できる。設定で直近20件を再発行・削除できる。氏名は画像作成にのみ使用し保存・送信しない。端末内の記録に基づくため第三者による本人証明には使えない。
+
+リポジトリ版はロゴを同一オリジンから読み込むため、ルートで `python3 -m http.server 8791 --bind 127.0.0.1` を起動する。別の端末で `node tests/certificates.mjs` を実行して発行、再発行、保存、対象外条件を確認する。

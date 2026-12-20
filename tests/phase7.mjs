@@ -43,7 +43,7 @@ try{
    assert.equal(await p.evaluate(()=>route.step),j);
    await pick(true);
   }
-  await check();await c('#routePrev');await c('#routeHint');await c('#langBtn');await check();await pick(true);
+  await check();await c('#routePrev');await c('#routeHint');await c('#langBtn');assert.equal(await p.getAttribute('html','lang'),'zh-CN');await check();await c('#langBtn');await check();await pick(true);
   const old=await p.evaluate(()=>E.lineKey(route.l));
   await c('#routeNext');assert.notEqual(await p.evaluate(()=>E.lineKey(route.l)),old);
   await c('#routeHome');await c('#free');await c('#pinLine');
@@ -59,7 +59,7 @@ try{
   }
   await p.reload();assert.ok(await p.evaluate(()=>document.body.classList.contains('night')));
   await p.evaluate(()=>home());
-  for(const lang of ['ja','en']){
+  for(const lang of ['ja','en','zh-CN']){
    const failures=await p.evaluate(lang=>{
     data.lang=lang;start(0);
     const problems=[...run.deck,...[1,2,3,4,'shot'].flatMap(stage=>E.makeDeck(stage,2,8))];
