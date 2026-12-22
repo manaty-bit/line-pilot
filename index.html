@@ -170,4 +170,5 @@ function dodgeRender(){dodge.paintKey='';syncTop();const g=graph({gridHalf:true}
 document.addEventListener('keydown',e=>{if(screen!=='dodge'||!dodge||e.altKey||e.ctrlKey||e.metaKey||document.querySelector('dialog[open]')||e.target.matches('input,select,textarea'))return;const k={ArrowLeft:['ai',-1],ArrowRight:['ai',1],ArrowDown:['bi',-1],ArrowUp:['bi',1]}[e.key];if(k){e.preventDefault();dodgeChange(...k)}});document.addEventListener('visibilitychange',()=>{if(document.hidden)dodgePause()});window.addEventListener('blur',dodgePause);
 
 home();
-</script></body></html>
+</script><script src="./lesson-tools-v1.js" data-app="line-pilot"></script>
+</body></html>
